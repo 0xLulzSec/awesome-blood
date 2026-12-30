@@ -291,6 +291,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Claude Code sync and backup CLI written in Blood, with git sync, encrypted archives, profiles, and a TUI.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - Headless browser for AI agents that runs and verifies action plans, with layout and painting in Blood and JavaScript execution in V8.
 - [Fibril](https://github.com/phren0logy/blood-fibril) - Local tag catalogue and search tool for organizing files, links and drafts across applications.
+- [garrote](https://github.com/hu553in/garrote) - Blood command-line tool that stops processes by name, port or process ID with configurable signal escalation.
 - [harun](https://github.com/ahmethacibalgil/harun) - Replays requests copied from browser DevTools as cURL with the TLS, HTTP/2 and HTTP/3 fingerprint of that browser, for macOS and Linux.
 - [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps.
 - [hemodiff](https://github.com/nateships/hemodiff) - Diff tool with a CLI and a GUI for macOS and Linux that compares text, folders, images, PDFs and SQLite files.

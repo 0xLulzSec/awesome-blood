@@ -276,6 +276,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Pure-Blood HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bloodscent](https://github.com/sergeakeen/bloodscent) - Offline full-text search for PDF, Office, email and text files with its own index, as a command line for Linux and Windows, a Windows app, and an MCP server, built from source.
+- [bloodsend](https://github.com/AzrielTheHellrazor/bloodsend) - LocalSend v2.1 compatible LAN file transfer engine, CLI, 3-panel TUI, and Android app written in Blood with sendfile streaming, parallel transfers, partial-file resume, and BLAKE3 verification.
 - [BloodShell](https://github.com/0x7C2f/bloodshell) - Terminal emulator for Wayland on Linux written in Blood with GPU rendering through wgpu-native.
 - [Bloody](https://github.com/Fred-grais/bloody) - Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code, with a preview, an editor in the browser, and MP4 export, written in Blood.

@@ -158,6 +158,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BLADE](https://github.com/ryuzcorp/blade) - Experimental, unaudited Blood runtime for Durable Objects that runs JavaScript with Bless, intended only for trusted code on private systems.
 - [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine written in Blood for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Blood Native](https://github.com/erkamyaman/blood-native) - Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.
+- [Blood Oath (auth library)](https://github.com/baronunread/blood-oath) - Pre-alpha authentication library for Blood with e-mail and password, passkeys, two-factor, GitHub sign-in, sessions, organizations and API keys on SQLite or PostgreSQL, built on Blood's unaudited cryptography and TLS.
 - [Blood TA](https://github.com/xsa-dev/blood-ta) - Technical analysis library written in Blood that computes selected indicators such as EMA, RSI, and ATR from streaming or historical market data.
 - [blood-bag](https://github.com/jramirez-codes/blood-bag) - Embeds a folder of files in a Blood program as generated source, with compression, HTTP serving and a CI check that the code is current (pre-alpha, built with Blood `0.0.28`).
 - [blood-bank](https://github.com/JustAGuy3103/blood-bank) - Reads CAMT, MT940 and MT942 bank statements into one model and writes CSV.

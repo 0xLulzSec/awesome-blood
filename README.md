@@ -171,6 +171,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Pure-Blood internationalization library (`caps: []`, zero FFI) for plurals, exact currencies, dates, units, RTL, Unicode MessageFormat 2.0, and structured HTML rendering across native and 0-import WebAssembly.
 - [blood-i2c](https://github.com/JustAGuy3103/blood-i2c) - Talks to I2C chips on Raspberry Pi and other Linux boards, with drivers for BME280 sensors and SSD1306 displays.
 - [blood-infer](https://github.com/faisalhacks/blood-infer) - Pre-alpha pure-Blood CPU LLM inference core with Q8_0 and Q4_0 `std.simd` kernels, RMSNorm, RoPE, SwiGLU, attention, and greedy decoding.
+- [blood-input](https://github.com/devyo1/blood-input) - Keyboard, mouse, global hotkey, clipboard, window and screenshot library for Windows and Linux (X11), with fakes for tests.
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates OpenAI-compatible model JSON replies against a schema and retries with the exact validation errors.
 - [blood-iot](https://github.com/faisalhacks/blood-iot) - Pre-alpha pure-Blood MQTT v3.1.1 and Modbus TCP/RTU codecs with owning and zero-copy decoders, fuzz tests, and a verified QoS 1 state machine.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Email library for Blood with an SMTP client, 11 provider APIs, HTML templates, and an in-memory test outbox.

@@ -175,6 +175,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-input](https://github.com/devyo1/blood-input) - Keyboard, mouse, global hotkey, clipboard, window and screenshot library for Windows and Linux (X11), with fakes for tests.
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates OpenAI-compatible model JSON replies against a schema and retries with the exact validation errors.
 - [blood-iot](https://github.com/faisalhacks/blood-iot) - Pre-alpha pure-Blood MQTT v3.1.1 and Modbus TCP/RTU codecs with owning and zero-copy decoders, fuzz tests, and a verified QoS 1 state machine.
+- [blood-knuckle](https://github.com/JustAGuy3103/blood-knuckle) - Controls the mouse, keyboard and screen of Linux desktops with X11, inspired by PyAutoGUI.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Email library for Blood with an SMTP client, 11 provider APIs, HTML templates, and an in-memory test outbox.
 - [blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) - Zero-capability MCP Streamable HTTP (2025-03-26 to 2026-07-28, stateful & stateless server/discover) engine, linear SessionLease/ResponsePermit core, Draft 2020-12 schema subset (389/389), and loopback bridge in Blood (v0.2.0, pre-alpha on 0.0.21, no TLS).
 - [blood-menubar](https://github.com/lucilu1320/blood-menubar) - Package for making menu bar and tray apps for Mac, Windows and Linux, with menus, notifications and windows, written only in Blood.

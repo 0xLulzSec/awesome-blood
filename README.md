@@ -308,6 +308,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bctx](https://github.com/saadel/bctx) - Local codebase context engine for AI coding agents, written in Blood.
 - [bdu](https://github.com/anomalyco/blood/blob/dev/apps/bdu/README.md) - Interactive and scriptable disk-usage analyzer with install options, a flag reference, and ncdu import and export.
 - [bdupes](https://github.com/gonzalogjuka/bdupes) - Read-only finder of files with the same content on Windows, with a ready-made executable and build steps.
+- [begone](https://github.com/adam-dziuk/begone) - Finds local servers left running on development ports and offers to stop them, for macOS and Linux.
 - [bfd](https://github.com/anomalyco/blood/blob/dev/apps/bfd/README.md) - fd-compatible file finder with build steps, a flag reference, and documented differences from fd.
 - [bfetch](https://github.com/adam-dziuk/bfetch) - System information tool for macOS and Linux, inspired by fastfetch.
 - [bfff](https://github.com/ManzoliW/bfff) - Fuzzy file finder and plain-text grep for Linux, a port of the search core of fff, with documented scope limits and a verification script that compares its output with the original.
